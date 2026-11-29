@@ -168,13 +168,14 @@
     padding: 16px var(--edge);
   }
   .mark{
-    font-family: var(--mono);
-    font-weight:700;
-    font-size: 14px;
-    letter-spacing: 0.02em;
+    display:inline-flex;
+    align-items:center;
     text-decoration:none;
-    border: 1px solid var(--ink);
-    padding: 4px 8px;
+  }
+  .mark img{
+    height: 20px;
+    width: auto;
+    display:block;
   }
   .navlinks{
     display:flex;
@@ -566,7 +567,6 @@
     font-family: var(--mono); font-size: 10px; letter-spacing: 0.04em;
     color: var(--muted); line-height:1.5;
   }
-  .gallery-card.disabled{ cursor: default; }
   .gallery-card .g-tag{
     font-family: var(--mono); font-size: 10.5px; letter-spacing:0.06em;
     text-transform:uppercase; color: var(--muted); display:block; margin-bottom: 8px;
@@ -655,7 +655,7 @@
 
   <header>
     <div class="nav">
-      <a class="mark" href="index.html">AA</a>
+      <a class="mark" href="index.html"><img src="images/aa-logo.png" alt="Anis Amir"></a>
       <ul class="navlinks">
         <li><a href="index.html#work">Work</a></li>
         <li><a href="index.html#play">Play</a></li>
@@ -690,26 +690,6 @@
             <div class="g-title">Route No. 20</div>
             <p class="g-desc">An ode to the characters of Karachi's No. 20 bus route.</p>
           </a>
-
-          <!-- Placeholder gallery slot -->
-          <div class="gallery-card disabled">
-            <div class="g-thumb placeholder">
-              <span>[PLACEHOLDER<br>Gallery cover image, 4:3]</span>
-            </div>
-            <span class="g-tag">[Placeholder — location]</span>
-            <div class="g-title">[Placeholder — project title]</div>
-            <p class="g-desc">Coming soon.</p>
-          </div>
-
-          <!-- Placeholder gallery slot -->
-          <div class="gallery-card disabled">
-            <div class="g-thumb placeholder">
-              <span>[PLACEHOLDER<br>Gallery cover image, 4:3]</span>
-            </div>
-            <span class="g-tag">[Placeholder — location]</span>
-            <div class="g-title">[Placeholder — project title]</div>
-            <p class="g-desc">Coming soon.</p>
-          </div>
 
         </div>
       </div>
